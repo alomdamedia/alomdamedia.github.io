@@ -1,0 +1,68 @@
+{
+ "title": "راديو",
+ "intro": "محطات شغالة بتشتغل من غير تسجيل. دوس على المحطة عشان تسمعها.",
+ "note": "التشغيل محتاج نت، وبيبدأ لما تدوس بنفسك (مفيش تشغيل تلقائي).",
+ "stations": [
+  {
+   "id": "quran-cairo",
+   "name": "إذاعة القرآن الكريم من القاهرة",
+   "url": "https://n0e.radiojar.com/8s5u5tpdtwzuv",
+   "cat": "قرآن",
+   "live": true
+  },
+  {
+   "id": "tarateel",
+   "name": "إذاعة الترتيل",
+   "url": "https://qurango.net/radio/tarateel",
+   "cat": "قرآن"
+  },
+  {
+   "id": "yasser",
+   "name": "ياسر الدوسري",
+   "url": "https://qurango.net/radio/yasser_aldosari",
+   "cat": "قرآن"
+  },
+  {
+   "id": "mustafa",
+   "name": "مصطفى إسماعيل",
+   "url": "https://qurango.net/radio/mustafa_ismail",
+   "cat": "قرآن"
+  },
+  {
+   "id": "afasy",
+   "name": "مشاري العفاسي",
+   "url": "https://qurango.net/radio/mishary_alafasi",
+   "cat": "قرآن"
+  },
+  {
+   "id": "husary",
+   "name": "محمود خليل الحصري",
+   "url": "https://qurango.net/radio/mahmoud_khalil_alhussary",
+   "cat": "قرآن"
+  },
+  {
+   "id": "basit",
+   "name": "عبد الباسط عبد الصمد",
+   "url": "https://qurango.net/radio/abdulbasit_abdulsamad",
+   "cat": "قرآن"
+  },
+  {
+   "id": "maher",
+   "name": "ماهر المعيقلي",
+   "url": "https://qurango.net/radio/maher_almuaiqly",
+   "cat": "قرآن"
+  },
+  {
+   "id": "hits882",
+   "name": "راديو هيتس ٨٨.٢ القاهرة",
+   "url": "https://radiohits882.radioca.st/;",
+   "cat": "عام"
+  },
+  {
+   "id": "wayak",
+   "name": "راديو وياك",
+   "url": "https://work.radiowayak.org/listen/live/live.mp3",
+   "cat": "عام"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+/* ===== الوضع الليلي ===== */
+html.dark{
+  --sand:#0f1512; --sand2:#141c18; --card:#18211c; --ink:#eaf0ec; --ink2:#a6b3ac;
+  --green:#3fb98f; --green2:#54cba2; --gold:#e0c070; --gold2:#efdca4;
+  --line:rgba(234,240,236,.14); --shadow:0 8px 24px rgba(0,0,0,.42);
+}
+html.dark body{
+  background-image:radial-gradient(circle at 12% 4%,rgba(224,192,112,.07),transparent 42%),
+                   radial-gradient(circle at 88% 96%,rgba(63,185,143,.09),transparent 46%);
+}
+html.dark #topbar{background:#123027}
+html.dark #tabbar{background:rgba(16,23,20,.97);border-top-color:rgba(234,240,236,.10)}
+html.dark .ayah{color:#eaf0ec}
+html.dark .hcard .htxt{color:#eaf0ec}
+html.dark .hero{background:linear-gradient(160deg,#123027,#1b5341)}
+html.dark .btn.primary{background:#2f9c78;color:#08130f}
+html.dark .btn.ghost{background:rgba(234,240,236,.08);color:#eaf0ec}
+html.dark .chip{background:rgba(234,240,236,.07);color:#d7e2db}
+html.dark .chip.on{background:#3fb98f;color:#08130f}
+html.dark .card,html.dark .tile,html.dark .row,html.dark .hcard,html.dark .rrow,html.dark .searchbox{background:var(--card)}
+html.dark .searchbox input{color:#eaf0ec}
+html.dark .surah-head .nm{color:#54cba2}
+html.dark .bismillah{color:#54cba2}
+html.dark .ayah .mark{background:rgba(224,192,112,.12)}
+html.dark .qdeg,html.dark .wname,html.dark .tword,html.dark .tbig{color:#54cba2}
+html.dark .tbig{background:radial-gradient(circle at 50% 35%,#1c2722,#141c18);border-color:rgba(84,203,162,.25)}
+html.dark .pnote{background:rgba(224,192,112,.10);color:#e6d6a6;border-color:rgba(224,192,112,.22)}
+html.dark .sheet-body{background:var(--card)}
+html.dark #sheet{background:rgba(0,0,0,.6)}
+html.dark .boot-card{background:var(--card);color:var(--ink)}
+html.dark .toast{background:#243029;color:#eaf0ec}
+
+/* حجم خط الحديث */
+.hcard .htxt{font-size:var(--hfs,16.5px)}
+
+/* كارت الصورة */
+.shsheet{position:fixed;top:0;right:0;bottom:0;left:0;z-index:300;background:rgba(10,15,13,.72);
+  display:-webkit-box;display:-webkit-flex;display:flex;align-items:flex-end;justify-content:center;
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.shbox{width:100%;max-width:520px;max-height:94vh;overflow:auto;background:var(--card);color:var(--ink);
+  border-radius:18px 18px 0 0;padding:14px}
+.shhead{display:-webkit-box;display:-webkit-flex;display:flex;align-items:center;justify-content:space-between;
+  gap:8px;margin-bottom:10px;font-size:15px}
+.shhead .x{width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.06);font-size:15px;line-height:1}
+html.dark .shhead .x{background:rgba(255,255,255,.10)}
+.shbox img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.shbox .acts{display:-webkit-box;display:-webkit-flex;display:flex;gap:8px;margin-top:12px}
+.shbox .pnote{margin-top:10px}
+.icon-btn.shbtn{display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;align-items:center;justify-content:center;
+  width:32px;height:32px;border-radius:9px;background:rgba(15,76,58,.07)}
+html.dark .icon-btn.shbtn{background:rgba(234,240,236,.10)}
+.icon-btn.shbtn svg{width:17px;height:17px;fill:currentColor}
+html.dark .banner{background:linear-gradient(180deg,#262a1e,#1e2620);color:#e6d6a6;border-color:rgba(224,192,112,.22)}
+html.dark .banner b{color:#f0e2b8}
+html.dark .tiles .tile{color:var(--ink)}
+html.dark .hero .h-time,html.dark .hero .h-loc{color:#cfe0d7}
+html.dark .duatxt,html.dark .duasrc{color:#eaf0ec}
+html.dark .hsrc,html.dark .hmeta{color:#a6b3ac}
